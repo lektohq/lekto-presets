@@ -71,7 +71,8 @@ companies and offices you deal with. Use generic names, such as `Tax office` or 
    `lekto-run lekto presets check <folder>`, from a clone of Lekto
    `uv run --project backend lekto presets check <folder>`. It names each problem with its file
    and line.
-4. Open a pull request. Every preset is read before it is merged.
+4. Open a pull request. The CI runs the same check with Lekto's `main`, and every preset is read
+   before it is merged.
 
 By contributing a preset you release it under CC0 1.0, as everything here.
 
