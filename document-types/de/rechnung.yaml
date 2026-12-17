@@ -1,0 +1,28 @@
+tags:
+  - name: Finanzen
+    scope: document_type
+    icon: wallet
+document_types:
+  - name: Rechnung
+    description: Rechnungen und Quittungen für Waren und Leistungen, auch Abschlags- und
+      Schlussrechnungen.
+    title_pattern: "{{ contact }} – Rechnung{% if field.rechnungsnummer %} {{ field.rechnungsnummer }}{% endif %}"
+    groups: [Finanzen]
+    icon: receipt
+    retention:
+      base: document_date
+      shift: {count: 10, unit: years}
+      end_of: year
+fields:
+  - name: Rechnungsnummer
+    data_type: text
+    document_types: [Rechnung]
+    description: Die Nummer der Rechnung, wie sie auf ihr steht.
+  - name: Betrag
+    data_type: amount
+    document_types: [Rechnung]
+    description: Der Betrag, der zu zahlen ist, brutto.
+  - name: Fällig am
+    data_type: date
+    document_types: [Rechnung]
+    description: Der Tag, bis zu dem die Rechnung zu zahlen ist.

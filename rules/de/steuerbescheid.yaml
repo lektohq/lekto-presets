@@ -1,0 +1,33 @@
+rules:
+  - name: Steuerbescheid
+    conditions:
+      all:
+        - field: contact
+          op: is
+          value: Finanzamt
+        - field: text
+          op: matches
+          value: Bescheid
+    actions:
+      - type: set_document_type
+        document_type: Steuerbescheid
+      - type: add_tags
+        tags: [Steuern]
+      - type: set_resubmission
+        date:
+          base: document_date
+          shift: {count: 3, unit: weeks}
+        note: Bescheid prüfen; ein Einspruch ist nur innerhalb einer Frist möglich.
+document_types:
+  - name: Steuerbescheid
+    description: Bescheide des Finanzamts über Einkommensteuer, Grundsteuer und andere Steuern,
+      auch über Vorauszahlungen.
+    groups: [Finanzen]
+    icon: landmark
+tags:
+  - name: Finanzen
+    scope: document_type
+    icon: wallet
+  - name: Steuern
+    icon: landmark
+    color: blue
