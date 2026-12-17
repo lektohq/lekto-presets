@@ -1,5 +1,6 @@
 lenses:
   - name: Open invoices
+    description: Invoices not paid yet, by due date; paid ones get the tag Paid.
     filter:
       document_types: [Invoice]
       not_tags: [Paid]

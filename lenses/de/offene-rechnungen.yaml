@@ -1,5 +1,7 @@
 lenses:
   - name: Offene Rechnungen
+    description: Rechnungen, die noch nicht bezahlt sind, nach Fälligkeit; bezahlte bekommen
+      das Tag Bezahlt.
     filter:
       document_types: [Rechnung]
       not_tags: [Bezahlt]

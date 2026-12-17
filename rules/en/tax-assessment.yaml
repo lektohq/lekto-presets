@@ -1,5 +1,7 @@
 rules:
   - name: Tax assessment
+    description: Recognises assessments of the tax office, files them and brings them back
+      after three weeks to check them.
     conditions:
       all:
         - field: contact

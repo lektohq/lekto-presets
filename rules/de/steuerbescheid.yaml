@@ -1,5 +1,7 @@
 rules:
   - name: Steuerbescheid
+    description: Erkennt Bescheide des Finanzamts, ordnet sie ein und legt sie nach drei Wochen
+      zur Prüfung wieder vor.
     conditions:
       all:
         - field: contact
