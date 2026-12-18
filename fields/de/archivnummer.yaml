@@ -1,0 +1,6 @@
+fields:
+  - name: Archivnummer
+    data_type: number
+    description: >-
+      Die Archivnummer eines Papiers aus einem aufgeklebten QR-Code mit dem Präfix ASN: die Zahl
+      ohne das Präfix und ohne vorangestellte Nullen.
