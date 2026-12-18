@@ -1,0 +1,6 @@
+document_types:
+  - name: Tax certificate
+    description: >-
+      Certificate for the tax return: annual tax certificate, statement of income, certificate of
+      contributions to an insurance, certificate under income tax law. Not: Wage tax certificate.
+    icon: calculator

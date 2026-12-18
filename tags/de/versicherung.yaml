@@ -1,0 +1,6 @@
+tags:
+  - name: Versicherung
+    scope: contact
+    description: Versicherungen und Krankenkassen.
+    icon: shield-check
+    color: sky

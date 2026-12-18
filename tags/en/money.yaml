@@ -1,0 +1,48 @@
+tags:
+  - name: Money
+    scope: topic
+    description: >-
+      A topic for each account and investment, from the current account to retirement savings; Lekto
+      files the documents.
+    icon: banknote
+    color: green
+  - name: Current account
+    scope: topic
+    parent: Money
+    icon: banknote
+    color: green
+  - name: Savings account
+    scope: topic
+    parent: Money
+    icon: piggy-bank
+    color: lime
+  - name: Fixed deposit
+    scope: topic
+    parent: Money
+    icon: lock
+    color: teal
+  - name: Brokerage account
+    scope: topic
+    parent: Money
+    icon: chart-line
+    color: fuchsia
+  - name: Credit card
+    scope: topic
+    parent: Money
+    icon: credit-card
+    color: sky
+  - name: Loan
+    scope: topic
+    parent: Money
+    icon: hand-coins
+    color: red
+  - name: Home savings
+    scope: topic
+    parent: Money
+    icon: house-plus
+    color: amber
+  - name: Retirement savings
+    scope: topic
+    parent: Money
+    icon: hourglass
+    color: violet

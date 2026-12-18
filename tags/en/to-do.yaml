@@ -1,0 +1,6 @@
+tags:
+  - name: To do
+    description: Documents still to be dealt with; given by hand only, never by Lekto.
+    assignment: manual
+    icon: pin
+    color: pink

@@ -1,0 +1,6 @@
+tags:
+  - name: Insurer
+    scope: contact
+    description: Insurance companies and health insurance funds.
+    icon: shield-check
+    color: sky

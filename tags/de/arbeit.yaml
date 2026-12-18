@@ -1,0 +1,7 @@
+tags:
+  - name: Arbeit
+    scope: topic
+    description: >-
+      Alles zur Arbeit: Vertrag, Abrechnungen, Zeugnisse und Schriftwechsel mit dem Arbeitgeber.
+    icon: briefcase
+    color: orange

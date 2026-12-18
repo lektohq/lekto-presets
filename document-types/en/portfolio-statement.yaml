@@ -1,0 +1,7 @@
+document_types:
+  - name: Portfolio statement
+    description: >-
+      Holdings and performance of a securities account or a managed portfolio: statement of
+      holdings, quarterly report, portfolio overview, quarterly statement. Not: single purchases and
+      sales (Trade confirmation).
+    icon: chart-line

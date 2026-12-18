@@ -1,0 +1,7 @@
+document_types:
+  - name: Confirmation
+    description: >-
+      A body confirms a fact: confirmation of registration, of membership, of employment or of
+      insurance, confirmation of an account, vehicle inspection report. Not: Tax certificate, Pay
+      slip, Wage tax certificate.
+    icon: badge-check

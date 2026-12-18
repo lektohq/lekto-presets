@@ -1,0 +1,5 @@
+document_types:
+  - name: Handover record
+    description: >-
+      Record of a handover, mostly of a flat when moving in or out: condition, meter readings, keys.
+    icon: clipboard-check

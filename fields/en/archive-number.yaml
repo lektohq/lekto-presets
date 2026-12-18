@@ -1,0 +1,6 @@
+fields:
+  - name: Archive number
+    data_type: number
+    description: >-
+      The archive number of a paper from a QR code stuck on it with the prefix ASN: the number
+      without the prefix and without leading zeros.

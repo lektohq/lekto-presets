@@ -1,0 +1,6 @@
+tags:
+  - name: Telefon und Internet
+    scope: contact
+    description: Anbieter von Mobilfunk, Festnetz, Internet und Fernsehen.
+    icon: router
+    color: teal

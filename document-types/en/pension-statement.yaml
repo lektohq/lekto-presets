@@ -1,0 +1,7 @@
+document_types:
+  - name: Pension statement
+    description: >-
+      Annual statement of the state of a retirement provision: pension information and insurance
+      record of the statutory pension insurance, statement of the value of a life, pension or direct
+      insurance.
+    icon: piggy-bank

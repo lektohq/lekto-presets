@@ -1,0 +1,6 @@
+tags:
+  - name: Landlord
+    scope: contact
+    description: Landlords, property managers and housing companies.
+    icon: key
+    color: violet

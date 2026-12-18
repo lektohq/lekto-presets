@@ -1,0 +1,7 @@
+document_types:
+  - name: Wertpapierabrechnung
+    description: >-
+      Ein einzelner Vorgang im Depot: Kauf, Verkauf, Zeichnung, Ausschüttung, Dividende,
+      Bezugsrecht, Vorabpauschale, Verlustverrechnung. Nicht: Depotauszug (Depotbericht),
+      Jahressteuerbescheinigung.
+    icon: trending-up

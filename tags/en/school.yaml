@@ -1,0 +1,6 @@
+tags:
+  - name: School
+    scope: contact
+    description: Nurseries, schools, universities and other places of education.
+    icon: school
+    color: green

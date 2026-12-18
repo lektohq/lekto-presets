@@ -1,0 +1,7 @@
+document_types:
+  - name: Standmitteilung
+    description: >-
+      Jährliche Mitteilung über den Stand einer Altersvorsorge: Renteninformation und
+      Versicherungsverlauf der Rentenversicherung, Wert- oder Standmitteilung einer Lebens-, Renten-
+      oder Direktversicherung.
+    icon: piggy-bank

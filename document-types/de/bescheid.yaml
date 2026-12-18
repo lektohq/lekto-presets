@@ -1,0 +1,6 @@
+document_types:
+  - name: Bescheid
+    description: >-
+      Verbindliche Entscheidung einer Behörde oder Kasse: Steuerbescheid, Kfz-Steuerbescheid,
+      Elterngeld-, Kindergeld- oder ALG-Bescheid, Bußgeldbescheid. Nicht: Standmitteilung.
+    icon: stamp

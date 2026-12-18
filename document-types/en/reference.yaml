@@ -1,0 +1,6 @@
+document_types:
+  - name: Reference
+    description: >-
+      Assessment of a performance: school report, employment reference, report of a training, an
+      examination or an internship.
+    icon: graduation-cap

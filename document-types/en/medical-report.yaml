@@ -1,0 +1,6 @@
+document_types:
+  - name: Medical report
+    description: >-
+      Medical report on an examination or a treatment: doctor's letter, medical report, findings,
+      lab results, diagnosis, ultrasound. Not: a doctor's bill (Invoice).
+    icon: stethoscope

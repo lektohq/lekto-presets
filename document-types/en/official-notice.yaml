@@ -1,0 +1,7 @@
+document_types:
+  - name: Official notice
+    description: >-
+      Binding decision of an authority or a fund: tax assessment, vehicle tax assessment, notice on
+      parental allowance, child benefit or unemployment benefit, penalty notice. Not: Pension
+      statement.
+    icon: stamp

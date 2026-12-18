@@ -1,0 +1,6 @@
+document_types:
+  - name: Kostenaufstellung
+    description: >-
+      Jährliche Aufstellung der Kosten und Entgelte eines Kontos oder Depots: Entgeltaufstellung,
+      Kostenaufstellung, Ex-post-Kosteninformation.
+    icon: coins

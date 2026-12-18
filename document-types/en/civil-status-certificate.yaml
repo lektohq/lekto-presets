@@ -1,0 +1,6 @@
+document_types:
+  - name: Civil status certificate
+    description: >-
+      Official or church certificate of civil status: birth, marriage, death or baptism certificate,
+      extract from the civil status register.
+    icon: scroll-text

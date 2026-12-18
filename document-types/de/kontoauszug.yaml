@@ -1,0 +1,16 @@
+document_types:
+  - name: Kontoauszug
+    description: >-
+      Auszug eines Giro-, Spar-, Tagesgeld- oder Kreditkartenkontos: Buchungen eines Zeitraums mit
+      Saldo, Rechnungsabschluss, Kreditkartenabrechnung. Nicht: Depotauszug (Depotbericht),
+      jährliche Entgelte (Kostenaufstellung).
+    title_pattern: "{{ field.leistungszeitraum.start | date: '%Y/%m' }}"
+    icon: landmark
+fields:
+  - name: Leistungszeitraum
+    data_type: period
+    document_types: [Kontoauszug]
+    required_document_types: [Kontoauszug]
+    description: >-
+      Der Zeitraum, auf den sich der Inhalt des Dokuments bezieht: der Monat einer Abrechnung, die
+      Wochen eines Auszugs, das Jahr einer Nebenkostenabrechnung.

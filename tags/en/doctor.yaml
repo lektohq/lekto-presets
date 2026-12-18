@@ -1,0 +1,6 @@
+tags:
+  - name: Doctor
+    scope: contact
+    description: Doctors, practices, clinics and pharmacies.
+    icon: briefcase-medical
+    color: lime

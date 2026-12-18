@@ -1,0 +1,7 @@
+document_types:
+  - name: Steuerbescheinigung
+    description: >-
+      Bescheinigung für die Steuererklärung: Jahressteuerbescheinigung, Erträgnisaufstellung,
+      Beitragsbescheinigung einer Versicherung, Bescheinigung nach EStG. Nicht:
+      Lohnsteuerbescheinigung.
+    icon: calculator

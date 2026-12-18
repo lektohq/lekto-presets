@@ -1,0 +1,8 @@
+document_types:
+  - name: Vertrag
+    description: >-
+      Vereinbarung mit Pflichten beider Seiten, auch ihre Bestätigung oder Änderung: Vertrag,
+      Vertragsbestätigung, Auftragsbestätigung eines Tarifs, Versicherungsschein, Mietvertrag,
+      Arbeitsvertrag, Nachtrag. Nicht: Kündigung, allgemeine AGB (Dokument).
+    icon: signature
+    relation_target: true

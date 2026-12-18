@@ -1,0 +1,6 @@
+document_types:
+  - name: Social insurance notification
+    description: >-
+      Notification to the social insurance or its confirmation: the employer's notification
+      certificate, notification of contribution-free or credited periods to the pension insurance.
+    icon: shield-check

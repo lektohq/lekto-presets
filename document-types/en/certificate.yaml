@@ -1,0 +1,7 @@
+document_types:
+  - name: Certificate
+    description: >-
+      Proof of a training, an instruction or a qualification: certificate of attendance, training
+      certificate, language certificate, certificate of good conduct. Not: civil status certificate,
+      school report or employment reference.
+    icon: file-badge

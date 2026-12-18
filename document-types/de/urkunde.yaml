@@ -1,0 +1,6 @@
+document_types:
+  - name: Urkunde
+    description: >-
+      Amtliche oder kirchliche Urkunde zum Personenstand: Geburts-, Heirats-, Sterbe- oder
+      Taufurkunde, Auszug aus dem Personenstandsregister.
+    icon: scroll-text

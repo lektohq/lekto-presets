@@ -1,0 +1,7 @@
+document_types:
+  - name: Trade confirmation
+    description: >-
+      A single transaction in a securities account: purchase, sale, subscription, distribution,
+      dividend, subscription right, advance lump-sum tax, loss offsetting. Not: statement of
+      holdings (Portfolio statement), annual tax certificate.
+    icon: trending-up

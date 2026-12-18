@@ -1,0 +1,6 @@
+tags:
+  - name: Phone and internet
+    scope: contact
+    description: Providers of mobile, landline, internet and television.
+    icon: router
+    color: teal

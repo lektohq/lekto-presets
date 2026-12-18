@@ -1,0 +1,7 @@
+tags:
+  - name: Work
+    scope: topic
+    description: >-
+      Everything about work: contract, statements, references and letters with the employer.
+    icon: briefcase
+    color: orange

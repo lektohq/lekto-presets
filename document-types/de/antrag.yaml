@@ -1,0 +1,7 @@
+document_types:
+  - name: Antrag
+    description: >-
+      Eigener Antrag oder eigene Erklärung an eine Behörde, Kasse, Bank oder Versicherung: Antrag
+      auf Leistung, Versicherung oder Kredit, Änderungsantrag, Einkommensteuererklärung, Antrag auf
+      Lohnsteuer-Ermäßigung.
+    icon: send

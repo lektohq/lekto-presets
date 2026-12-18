@@ -1,0 +1,6 @@
+document_types:
+  - name: Übergabeprotokoll
+    description: >-
+      Protokoll einer Übergabe, meist einer Wohnung beim Ein- oder Auszug: Zustand, Zählerstände,
+      Schlüssel.
+    icon: clipboard-check

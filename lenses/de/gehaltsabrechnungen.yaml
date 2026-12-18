@@ -1,0 +1,51 @@
+lenses:
+  - name: Gehaltsabrechnungen
+    description: >-
+      Lohn- und Gehaltsabrechnungen als Kacheln, die neueste zuerst, mit Brutto, Netto und
+      Auszahlung.
+    filter:
+      document_types: [Entgeltbescheinigung]
+    sort: "-document_date"
+    layout: grid
+    card_fields: [Bruttoverdienst, Nettoverdienst, Auszahlungsbetrag]
+document_types:
+  - name: Entgeltbescheinigung
+    description: >-
+      Monatliche Abrechnung des Arbeitgebers über Lohn oder Gehalt: Entgeltbescheinigung, Lohn- oder
+      Gehaltsabrechnung, Bezügemitteilung. Nicht: Jahresbescheinigung fürs Finanzamt
+      (Lohnsteuerbescheinigung), Meldung zur Sozialversicherung.
+    title_pattern: "{{ field.leistungszeitraum.start | date: '%Y/%m' }}"
+    icon: banknote-check
+fields:
+  - name: Leistungszeitraum
+    data_type: period
+    document_types: [Entgeltbescheinigung]
+    required_document_types: [Entgeltbescheinigung]
+    description: >-
+      Der Zeitraum, auf den sich der Inhalt des Dokuments bezieht: der Monat einer Abrechnung, die
+      Wochen eines Auszugs, das Jahr einer Nebenkostenabrechnung.
+  - name: Bruttoverdienst
+    data_type: amount
+    document_types: [Entgeltbescheinigung]
+    required_document_types: [Entgeltbescheinigung]
+    description: >-
+      Das gesetzliche Brutto-Gehalt, auch Gesamt-Brutto genannt. Keine Gehaltsbestandteile oder
+      Abzüge.
+    position: 1
+  - name: Nettoverdienst
+    data_type: amount
+    document_types: [Entgeltbescheinigung]
+    required_document_types: [Entgeltbescheinigung]
+    description: >-
+      Das gesetzliche Nettogehalt, oft auch Gesetzliches Netto genannt. Nicht der
+      Überweisungsbetrag.
+    position: 2
+  - name: Auszahlungsbetrag
+    data_type: amount
+    document_types: [Entgeltbescheinigung]
+    required_document_types: [Entgeltbescheinigung]
+    description: >-
+      Wird in der Regel nach dem Gesetzlichen Netto genannt, entspricht aber nicht immer dem
+      Nettogehalt. Ohne Überweisung (Übertrag auf die laufende Abrechnung, Abzug der Nettozahlung):
+      0,00.
+    position: 3

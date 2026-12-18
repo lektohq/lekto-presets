@@ -1,0 +1,7 @@
+document_types:
+  - name: Application
+    description: >-
+      Own application or declaration to an authority, fund, bank or insurer: application for a
+      benefit, an insurance or a loan, request for a change, income tax return, application for a
+      wage tax allowance.
+    icon: send
