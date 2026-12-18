@@ -1,0 +1,6 @@
+tags:
+  - name: Bank
+    scope: contact
+    description: Banks, savings banks, brokers and credit card providers.
+    icon: landmark
+    color: amber
