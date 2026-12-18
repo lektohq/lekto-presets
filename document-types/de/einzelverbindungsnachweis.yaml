@@ -1,0 +1,6 @@
+document_types:
+  - name: Einzelverbindungsnachweis
+    description: >-
+      Einzelverbindungsnachweis (EVN) eines Mobilfunk- oder Telefonanbieters: Liste der Verbindungen
+      eines Monats, meist Anlage zur Rechnung.
+    icon: phone

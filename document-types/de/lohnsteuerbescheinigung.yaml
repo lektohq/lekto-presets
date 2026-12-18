@@ -1,0 +1,7 @@
+document_types:
+  - name: Lohnsteuerbescheinigung
+    description: >-
+      Lohnsteuerbescheinigung des Arbeitgebers für ein Kalenderjahr: Bruttoarbeitslohn, einbehaltene
+      Lohnsteuer, Solidaritätszuschlag, Kirchensteuer. Nicht: monatliche Abrechnung
+      (Entgeltbescheinigung), Bescheinigung einer Bank oder Versicherung (Steuerbescheinigung).
+    icon: percent

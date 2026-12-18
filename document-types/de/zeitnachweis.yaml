@@ -1,0 +1,16 @@
+document_types:
+  - name: Zeitnachweis
+    description: >-
+      Aufstellung geleisteter Arbeitszeit: Stundenzettel, Arbeitszeitnachweis, Zeiterfassung eines
+      Monats, Urlaubs- oder Überstundenkonto. Nicht: Lohn- oder Gehaltsabrechnung
+      (Entgeltbescheinigung).
+    title_pattern: "{{ field.leistungszeitraum.start | date: '%Y/%m' }}"
+    icon: calendar-clock
+fields:
+  - name: Leistungszeitraum
+    data_type: period
+    document_types: [Zeitnachweis]
+    required_document_types: [Zeitnachweis]
+    description: >-
+      Der Zeitraum, auf den sich der Inhalt des Dokuments bezieht: der Monat einer Abrechnung, die
+      Wochen eines Auszugs, das Jahr einer Nebenkostenabrechnung.

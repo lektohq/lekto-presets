@@ -1,0 +1,6 @@
+document_types:
+  - name: Zugangsdaten
+    description: >-
+      Zugangsdaten und Codes: PIN, PUK, Passwort, Aktivierungs- oder Freischaltcode,
+      Lizenzschlüssel, Brief zur Online-Ausweisfunktion.
+    icon: key-round

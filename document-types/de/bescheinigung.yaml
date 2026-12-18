@@ -1,0 +1,7 @@
+document_types:
+  - name: Bescheinigung
+    description: >-
+      Eine Stelle bestätigt einen Sachverhalt: Meldebestätigung, Mitgliedsbescheinigung,
+      Arbeitsbescheinigung, Versicherungsbestätigung, Registrierungsbestätigung, HU-Prüfbericht.
+      Nicht: Steuer-, Entgelt- oder Lohnsteuerbescheinigung.
+    icon: badge-check

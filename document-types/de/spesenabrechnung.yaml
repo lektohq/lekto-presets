@@ -1,0 +1,6 @@
+document_types:
+  - name: Spesenabrechnung
+    description: >-
+      Abrechnung dienstlicher Auslagen mit dem Arbeitgeber: Reisekostenabrechnung, Spesenabrechnung,
+      Auslagenerstattung, Kilometergeld. Nicht: Rechnung eines Anbieters (Rechnung).
+    icon: wallet

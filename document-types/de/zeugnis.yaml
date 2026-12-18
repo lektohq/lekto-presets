@@ -1,0 +1,6 @@
+document_types:
+  - name: Zeugnis
+    description: >-
+      Bewertung einer Leistung: Schulzeugnis, Arbeitszeugnis, Ausbildungs-, Prüfungs- oder
+      Praktikumszeugnis.
+    icon: graduation-cap

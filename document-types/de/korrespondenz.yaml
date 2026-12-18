@@ -1,0 +1,8 @@
+document_types:
+  - name: Korrespondenz
+    description: >-
+      Schriftwechsel in einer einzelnen Sache, die der Haushalt angestoßen hat oder auf die er
+      antworten soll: eigene Briefe und E-Mails, Reklamation, Beschwerde, Rückfrage und die
+      Antworten darauf. Nicht: Mitteilung an alle Kunden, auch persönlich adressiert (Dokument);
+      Antrag.
+    icon: mail

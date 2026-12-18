@@ -1,0 +1,7 @@
+document_types:
+  - name: Kündigung
+    description: >-
+      Beendigung eines Vertrags oder einer Mitgliedschaft, von welcher Seite auch immer: Kündigung,
+      Kündigungsbestätigung, Widerruf, Bestätigung des Vertragsendes. Nicht: der Vertrag selbst
+      (Vertrag).
+    icon: ban

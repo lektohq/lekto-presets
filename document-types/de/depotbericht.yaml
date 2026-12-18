@@ -1,0 +1,7 @@
+document_types:
+  - name: Depotbericht
+    description: >-
+      Bestand und Entwicklung eines Depots oder einer Vermögensverwaltung: Depotauszug,
+      Quartalsbericht, Finanzportfolio, Quartalsaufstellung. Nicht: einzelne Käufe und Verkäufe
+      (Wertpapierabrechnung).
+    icon: chart-line

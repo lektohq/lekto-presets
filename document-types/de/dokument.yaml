@@ -1,0 +1,8 @@
+document_types:
+  - name: Dokument
+    description: >-
+      Einseitige Mitteilung eines Unternehmens oder einer Stelle, die keine Antwort verlangt und zu
+      keinem anderen Typ passt: Kundeninformation, Willkommensschreiben, Änderung von AGB oder
+      Preisen, Preisliste, Leistungsbeschreibung, Merkblatt. Nicht: Schriftwechsel in einer Sache
+      (Korrespondenz).
+    icon: file-text

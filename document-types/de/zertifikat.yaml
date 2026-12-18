@@ -1,0 +1,7 @@
+document_types:
+  - name: Zertifikat
+    description: >-
+      Nachweis einer Schulung, Unterweisung oder Qualifikation: Teilnahmebescheinigung,
+      Schulungszertifikat, Sprachzertifikat, Führungszeugnis. Nicht: Urkunde zum Personenstand,
+      Schul- oder Arbeitszeugnis.
+    icon: file-badge

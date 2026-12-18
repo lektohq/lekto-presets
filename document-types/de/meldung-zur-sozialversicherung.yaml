@@ -1,0 +1,6 @@
+document_types:
+  - name: Meldung zur Sozialversicherung
+    description: >-
+      Meldung an die Sozialversicherung oder ihre Bestätigung: Meldebescheinigung des Arbeitgebers,
+      Meldung beitragsfreier Zeiten oder Anrechnungszeiten an die Rentenversicherung.
+    icon: shield-check

@@ -1,0 +1,6 @@
+document_types:
+  - name: Arztbrief
+    description: >-
+      Medizinischer Bericht über eine Untersuchung oder Behandlung: Arztbrief, Arztbericht, Befund,
+      Laborwerte, Diagnose, Ultraschall. Nicht: Arztrechnung (Rechnung).
+    icon: stethoscope

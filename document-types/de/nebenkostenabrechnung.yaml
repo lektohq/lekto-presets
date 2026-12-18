@@ -1,0 +1,15 @@
+document_types:
+  - name: Nebenkostenabrechnung
+    description: >-
+      Jährliche Abrechnung der Neben- oder Betriebskosten einer Wohnung oder eines Hauses:
+      Nebenkostenabrechnung, Betriebskostenabrechnung, Heizkostenabrechnung, Hausgeldabrechnung.
+      Nicht: Jahresabrechnung eines Strom- oder Gasanbieters (Rechnung).
+    icon: house
+fields:
+  - name: Leistungszeitraum
+    data_type: period
+    document_types: [Nebenkostenabrechnung]
+    required_document_types: [Nebenkostenabrechnung]
+    description: >-
+      Der Zeitraum, auf den sich der Inhalt des Dokuments bezieht: der Monat einer Abrechnung, die
+      Wochen eines Auszugs, das Jahr einer Nebenkostenabrechnung.

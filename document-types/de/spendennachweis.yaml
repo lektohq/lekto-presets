@@ -1,0 +1,7 @@
+document_types:
+  - name: Spendennachweis
+    description: >-
+      Zuwendungsbestätigung für eine Spende oder einen Mitgliedsbeitrag an eine gemeinnützige
+      Organisation, Partei oder Kirche, auch als Sammelbestätigung. Nicht: Bescheinigung einer Bank
+      oder Versicherung (Steuerbescheinigung).
+    icon: hand-coins
