@@ -1,0 +1,68 @@
+tags:
+  - name: Insurance
+    scope: topic
+    description: >-
+      A topic for each kind of insurance, from liability to travel insurance; Lekto files the
+      documents.
+    icon: shield
+    color: sky
+  - name: Liability
+    scope: topic
+    parent: Insurance
+    icon: shield
+    color: lime
+  - name: Household contents
+    scope: topic
+    parent: Insurance
+    icon: house
+    color: amber
+  - name: Buildings
+    scope: topic
+    parent: Insurance
+    icon: building
+    color: orange
+  - name: Car
+    scope: topic
+    parent: Insurance
+    icon: car-front
+    color: sky
+  - name: Health
+    scope: topic
+    parent: Insurance
+    icon: heart-pulse
+    color: pink
+  - name: Dental
+    scope: topic
+    parent: Insurance
+    icon: toothbrush
+    color: teal
+  - name: Long-term care
+    scope: topic
+    parent: Insurance
+    icon: hand-heart
+    color: violet
+  - name: Life
+    scope: topic
+    parent: Insurance
+    icon: shield-plus
+    color: blue
+  - name: Disability
+    scope: topic
+    parent: Insurance
+    icon: briefcase
+    color: fuchsia
+  - name: Accident
+    scope: topic
+    parent: Insurance
+    icon: ambulance
+    color: red
+  - name: Legal expenses
+    scope: topic
+    parent: Insurance
+    icon: scale
+    color: gray
+  - name: Travel
+    scope: topic
+    parent: Insurance
+    icon: plane
+    color: green
