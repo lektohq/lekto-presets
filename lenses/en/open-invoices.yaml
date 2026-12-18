@@ -1,0 +1,41 @@
+lenses:
+  - name: Open invoices
+    description: Invoices not paid yet, by due date; paid ones get the tag Paid.
+    filter:
+      document_types: [Invoice]
+      not_tags: [Paid]
+    sort: field
+    sort_field: Due date
+    grouping: due
+    due_field: Due date
+    card_fields: [Amount, Due date]
+tags:
+  - name: Paid
+    icon: circle-check
+    color: green
+  - name: Finances
+    scope: document_type
+    icon: wallet
+document_types:
+  - name: Invoice
+    description: Invoices and receipts for goods and services, also partial and final invoices.
+    title_pattern: "{{ contact }} – Invoice{% if field.invoice_number %} {{ field.invoice_number }}{% endif %}"
+    groups: [Finances]
+    icon: receipt
+    retention:
+      base: document_date
+      shift: {count: 10, unit: years}
+      end_of: year
+fields:
+  - name: Invoice number
+    data_type: text
+    document_types: [Invoice]
+    description: The number of the invoice, as it stands on it.
+  - name: Amount
+    data_type: amount
+    document_types: [Invoice]
+    description: The amount to pay, gross.
+  - name: Due date
+    data_type: date
+    document_types: [Invoice]
+    description: The day by which the invoice is to be paid.

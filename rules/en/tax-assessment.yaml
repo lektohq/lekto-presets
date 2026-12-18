@@ -1,0 +1,35 @@
+rules:
+  - name: Tax assessment
+    description: Recognises assessments of the tax office, files them and brings them back
+      after three weeks to check them.
+    conditions:
+      all:
+        - field: contact
+          op: is
+          value: Tax office
+        - field: text
+          op: matches
+          value: assessment
+    actions:
+      - type: set_document_type
+        document_type: Tax assessment
+      - type: add_tags
+        tags: [Taxes]
+      - type: set_resubmission
+        date:
+          base: document_date
+          shift: {count: 3, unit: weeks}
+        note: Check the assessment; an objection is possible within a time limit only.
+document_types:
+  - name: Tax assessment
+    description: Assessments of the tax office on income tax, property tax and other taxes, also
+      on advance payments.
+    groups: [Finances]
+    icon: landmark
+tags:
+  - name: Finances
+    scope: document_type
+    icon: wallet
+  - name: Taxes
+    icon: landmark
+    color: blue

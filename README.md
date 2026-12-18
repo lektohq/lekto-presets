@@ -36,6 +36,10 @@ instead of ids: `groups` for `group_ids`, `document_types` for `document_type_id
 `tag_ids`, `space` for `space_id`, and in a rule's condition `field_name` for `field_id`. A tag
 names its `scope` unless it is a document tag. Settings left out take Lekto's defaults.
 
+Every entry may have a `description`: the list of presets shows that of the thing a file is
+about. Document types and fields keep theirs; tags, rules, lenses and webhooks keep none, so
+there it only tells what the thing is for.
+
 ```yaml
 tags:
   - name: Finances
@@ -55,6 +59,10 @@ Contacts, spaces, users, mailboxes and intake folders stand by name only, as pla
 import assigns each to one of yours and never creates them. A rule that names a contact
 `Tax office` is imported once you say which of your contacts that is.
 
+A field that a template writes, as `field.<key>` in a title pattern or a rule's action, counts
+as named: the key is the field's name in lower case, umlauts as `ae`, `oe`, `ue`, other
+characters as `_` (`Fällig am` → `faellig_am`).
+
 An export from Lekto writes this format. Lekto reads it leniently: a setting it does not know or a
 value that does not fit is left out with the reason, and the rest is imported.
 
@@ -66,7 +74,8 @@ companies and offices you deal with. Use generic names, such as `Tax office` or 
 1. Set the thing up in Lekto and export it: the export in its dialog, or
    `GET /api/v1/<kind>/{id}/export` (`document-types`, `tags`, `fields`, `rules`, `webhooks`,
    `lenses`).
-2. Save it under its path. Replace real names with generic ones and read it through.
+2. Save it under its path. Replace real names with generic ones, give the thing a short
+   `description`, and read it through.
 3. Check it with Lekto's command `lekto presets check <folder>`: in Lekto's image
    `lekto-run lekto presets check <folder>`, from a clone of Lekto
    `uv run --project backend lekto presets check <folder>`. It names each problem with its file
