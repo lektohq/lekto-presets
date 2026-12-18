@@ -1,0 +1,6 @@
+tags:
+  - name: Arzt
+    scope: contact
+    description: Ärztinnen und Ärzte, Praxen, Kliniken und Apotheken.
+    icon: briefcase-medical
+    color: lime

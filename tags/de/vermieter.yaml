@@ -1,0 +1,6 @@
+tags:
+  - name: Vermieter
+    scope: contact
+    description: Vermieter, Hausverwaltungen und Wohnungsgesellschaften.
+    icon: key
+    color: violet

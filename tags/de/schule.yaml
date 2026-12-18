@@ -1,0 +1,6 @@
+tags:
+  - name: Schule
+    scope: contact
+    description: Kitas, Schulen, Hochschulen und andere Bildungseinrichtungen.
+    icon: school
+    color: green

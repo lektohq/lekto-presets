@@ -1,0 +1,6 @@
+tags:
+  - name: Bank
+    scope: contact
+    description: Banken, Sparkassen, Broker und Kreditkartenanbieter.
+    icon: landmark
+    color: amber
