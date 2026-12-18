@@ -4,8 +4,11 @@ tags:
     icon: wallet
 document_types:
   - name: Rechnung
-    description: Rechnungen und Quittungen für Waren und Leistungen, auch Abschlags- und
-      Schlussrechnungen.
+    description: >-
+      Forderung oder Abrechnung eines Anbieters über einen Betrag: Rechnung, Quittung, Abschlags-
+      und Schlussrechnung, Arztrechnung, Gutschrift, Erstattung, Abrechnung eines Tarifs, Bonus-
+      oder Prämienprogramms mit Auszahlung. Nicht: Nebenkosten-, Spesen- oder
+      Wertpapierabrechnung, Kostenaufstellung, Kontoauszug, Bescheid.
     title_pattern: "{{ contact }} – Rechnung{% if field.rechnungsnummer %} {{ field.rechnungsnummer }}{% endif %}"
     groups: [Finanzen]
     icon: receipt
