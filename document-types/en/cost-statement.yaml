@@ -1,0 +1,6 @@
+document_types:
+  - name: Cost statement
+    description: >-
+      Annual statement of the costs and charges of an account or a securities account: statement of
+      charges, cost statement, ex-post cost information.
+    icon: coins

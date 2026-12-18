@@ -1,0 +1,37 @@
+document_types:
+  - name: Pay slip
+    description: >-
+      The employer's monthly statement of wages or salary: pay slip, payroll statement, salary
+      statement. Not: the annual certificate for the tax office (Wage tax certificate), Social
+      insurance notification.
+    title_pattern: "{{ field.period.start | date: '%Y/%m' }}"
+    icon: banknote-check
+fields:
+  - name: Period
+    data_type: period
+    document_types: [Pay slip]
+    required_document_types: [Pay slip]
+    description: >-
+      The period the content of the document refers to: the month of a statement, the weeks of an
+      account statement, the year of a service charge statement.
+  - name: Gross pay
+    data_type: amount
+    document_types: [Pay slip]
+    required_document_types: [Pay slip]
+    description: >-
+      The statutory gross pay, also called total gross. No single parts of the pay, no deductions.
+    position: 1
+  - name: Net pay
+    data_type: amount
+    document_types: [Pay slip]
+    required_document_types: [Pay slip]
+    description: The statutory net pay, often called statutory net. Not the amount transferred.
+    position: 2
+  - name: Payout
+    data_type: amount
+    document_types: [Pay slip]
+    required_document_types: [Pay slip]
+    description: >-
+      Usually stated after the statutory net, but not always the same as the net pay. Without a
+      transfer (carried over to the current statement, net payment deducted): 0.00.
+    position: 3

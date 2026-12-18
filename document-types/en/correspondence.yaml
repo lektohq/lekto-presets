@@ -1,0 +1,7 @@
+document_types:
+  - name: Correspondence
+    description: >-
+      Letters on a single matter that the household started or is to answer: own letters and
+      e-mails, claim, complaint, query and the answers to them. Not: a message to all customers,
+      even if addressed personally (Document); Application.
+    icon: mail

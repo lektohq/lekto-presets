@@ -1,0 +1,8 @@
+document_types:
+  - name: Contract
+    description: >-
+      Agreement with duties on both sides, also its confirmation or change: contract, contract
+      confirmation, order confirmation of a tariff, insurance policy, tenancy agreement, employment
+      contract, amendment. Not: Cancellation, general terms (Document).
+    icon: signature
+    relation_target: true

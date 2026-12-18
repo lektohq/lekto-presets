@@ -1,0 +1,15 @@
+document_types:
+  - name: Timesheet
+    description: >-
+      Record of the hours worked: timesheet, record of working time, time recording of a month,
+      holiday or overtime account. Not: wage or salary statement (Pay slip).
+    title_pattern: "{{ field.period.start | date: '%Y/%m' }}"
+    icon: calendar-clock
+fields:
+  - name: Period
+    data_type: period
+    document_types: [Timesheet]
+    required_document_types: [Timesheet]
+    description: >-
+      The period the content of the document refers to: the month of a statement, the weeks of an
+      account statement, the year of a service charge statement.

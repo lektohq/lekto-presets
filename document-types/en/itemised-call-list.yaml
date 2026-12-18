@@ -1,0 +1,6 @@
+document_types:
+  - name: Itemised call list
+    description: >-
+      Itemised list of the calls of a mobile or phone provider: the connections of a month, mostly
+      an attachment to the invoice.
+    icon: phone

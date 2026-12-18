@@ -1,0 +1,7 @@
+document_types:
+  - name: Cancellation
+    description: >-
+      End of a contract or a membership, from whichever side: notice of termination, confirmation of
+      cancellation, withdrawal, confirmation that the contract ends. Not: the contract itself
+      (Contract).
+    icon: ban

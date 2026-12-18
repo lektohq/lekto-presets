@@ -1,0 +1,6 @@
+document_types:
+  - name: Donation receipt
+    description: >-
+      Receipt for a donation or a membership fee to a charity, a party or a church, also as a
+      collective receipt. Not: a certificate of a bank or an insurer (Tax certificate).
+    icon: hand-coins

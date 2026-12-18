@@ -1,0 +1,7 @@
+document_types:
+  - name: Wage tax certificate
+    description: >-
+      The employer's wage tax certificate for a calendar year: gross wages, wage tax withheld,
+      solidarity surcharge, church tax. Not: the monthly statement (Pay slip), a certificate of a
+      bank or an insurer (Tax certificate).
+    icon: percent

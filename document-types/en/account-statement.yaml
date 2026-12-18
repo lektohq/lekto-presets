@@ -1,0 +1,16 @@
+document_types:
+  - name: Account statement
+    description: >-
+      Statement of a current, savings, instant-access or credit card account: the bookings of a
+      period with the balance, closing statement, credit card statement. Not: statement of holdings
+      (Portfolio statement), annual charges (Cost statement).
+    title_pattern: "{{ field.period.start | date: '%Y/%m' }}"
+    icon: landmark
+fields:
+  - name: Period
+    data_type: period
+    document_types: [Account statement]
+    required_document_types: [Account statement]
+    description: >-
+      The period the content of the document refers to: the month of a statement, the weeks of an
+      account statement, the year of a service charge statement.

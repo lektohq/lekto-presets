@@ -1,0 +1,15 @@
+document_types:
+  - name: Service charge statement
+    description: >-
+      Annual statement of the service or operating costs of a flat or a house: service charge
+      statement, operating cost statement, heating cost statement, statement of the owners'
+      association. Not: annual bill of an electricity or gas supplier (Invoice).
+    icon: house
+fields:
+  - name: Period
+    data_type: period
+    document_types: [Service charge statement]
+    required_document_types: [Service charge statement]
+    description: >-
+      The period the content of the document refers to: the month of a statement, the weeks of an
+      account statement, the year of a service charge statement.

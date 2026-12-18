@@ -1,0 +1,6 @@
+document_types:
+  - name: Expense report
+    description: >-
+      Settlement of business expenses with the employer: travel expense report, expense report,
+      reimbursement of expenses, mileage allowance. Not: a provider's invoice (Invoice).
+    icon: wallet

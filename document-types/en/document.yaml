@@ -1,0 +1,7 @@
+document_types:
+  - name: Document
+    description: >-
+      One-way message of a company or a body that asks for no answer and fits no other type:
+      customer information, welcome letter, change of terms or prices, price list, service
+      description, information sheet. Not: letters on one matter (Correspondence).
+    icon: file-text
