@@ -12,7 +12,7 @@ rules:
           value: Bescheid
     actions:
       - type: set_document_type
-        document_type: Steuerbescheid
+        document_type: Bescheid
       - type: add_tags
         tags: [Steuern]
       - type: set_resubmission
@@ -21,15 +21,12 @@ rules:
           shift: {count: 3, unit: weeks}
         note: Bescheid prüfen; ein Einspruch ist nur innerhalb einer Frist möglich.
 document_types:
-  - name: Steuerbescheid
-    description: Bescheide des Finanzamts über Einkommensteuer, Grundsteuer und andere Steuern,
-      auch über Vorauszahlungen.
-    groups: [Finanzen]
-    icon: landmark
+  - name: Bescheid
+    description: >-
+      Verbindliche Entscheidung einer Behörde oder Kasse: Steuerbescheid, Kfz-Steuerbescheid,
+      Elterngeld-, Kindergeld- oder ALG-Bescheid, Bußgeldbescheid. Nicht: Standmitteilung.
+    icon: stamp
 tags:
-  - name: Finanzen
-    scope: document_type
-    icon: wallet
   - name: Steuern
     icon: landmark
     color: blue
