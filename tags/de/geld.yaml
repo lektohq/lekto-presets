@@ -1,0 +1,48 @@
+tags:
+  - name: Geld
+    scope: topic
+    description: >-
+      Ein Thema je Konto und Anlage, vom Girokonto bis zur Altersvorsorge; Lekto ordnet die
+      Dokumente zu.
+    icon: banknote
+    color: green
+  - name: Girokonto
+    scope: topic
+    parent: Geld
+    icon: banknote
+    color: green
+  - name: Tagesgeld
+    scope: topic
+    parent: Geld
+    icon: piggy-bank
+    color: lime
+  - name: Festgeld
+    scope: topic
+    parent: Geld
+    icon: lock
+    color: teal
+  - name: Depot
+    scope: topic
+    parent: Geld
+    icon: chart-line
+    color: fuchsia
+  - name: Kreditkarte
+    scope: topic
+    parent: Geld
+    icon: credit-card
+    color: sky
+  - name: Kredit
+    scope: topic
+    parent: Geld
+    icon: hand-coins
+    color: red
+  - name: Bausparen
+    scope: topic
+    parent: Geld
+    icon: house-plus
+    color: amber
+  - name: Altersvorsorge
+    scope: topic
+    parent: Geld
+    icon: hourglass
+    color: violet

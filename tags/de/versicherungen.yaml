@@ -1,0 +1,68 @@
+tags:
+  - name: Versicherungen
+    scope: topic
+    description: >-
+      Ein Thema je Art der Versicherung, von der Haftpflicht bis zur Reiseversicherung; Lekto ordnet
+      die Dokumente zu.
+    icon: shield
+    color: sky
+  - name: Haftpflicht
+    scope: topic
+    parent: Versicherungen
+    icon: shield
+    color: lime
+  - name: Hausrat
+    scope: topic
+    parent: Versicherungen
+    icon: house
+    color: amber
+  - name: Wohngebäude
+    scope: topic
+    parent: Versicherungen
+    icon: building
+    color: orange
+  - name: Kfz
+    scope: topic
+    parent: Versicherungen
+    icon: car-front
+    color: sky
+  - name: Kranken
+    scope: topic
+    parent: Versicherungen
+    icon: heart-pulse
+    color: pink
+  - name: Zahnzusatz
+    scope: topic
+    parent: Versicherungen
+    icon: toothbrush
+    color: teal
+  - name: Pflege
+    scope: topic
+    parent: Versicherungen
+    icon: hand-heart
+    color: violet
+  - name: Leben
+    scope: topic
+    parent: Versicherungen
+    icon: shield-plus
+    color: blue
+  - name: Berufsunfähigkeit
+    scope: topic
+    parent: Versicherungen
+    icon: briefcase
+    color: fuchsia
+  - name: Unfall
+    scope: topic
+    parent: Versicherungen
+    icon: ambulance
+    color: red
+  - name: Rechtsschutz
+    scope: topic
+    parent: Versicherungen
+    icon: scale
+    color: gray
+  - name: Reise
+    scope: topic
+    parent: Versicherungen
+    icon: plane
+    color: green

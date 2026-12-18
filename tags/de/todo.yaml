@@ -1,0 +1,6 @@
+tags:
+  - name: Todo
+    description: Dokumente, um die man sich noch kümmern muss; nur von Hand vergeben, nie von Lekto.
+    assignment: manual
+    icon: pin
+    color: pink
