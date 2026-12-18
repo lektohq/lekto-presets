@@ -18,7 +18,11 @@ tags:
     icon: wallet
 document_types:
   - name: Invoice
-    description: Invoices and receipts for goods and services, also partial and final invoices.
+    description: >-
+      A provider's claim or statement over an amount: invoice, receipt, partial and final invoice,
+      credit note, refund, statement of a tariff or a bonus programme with a payout. Not: Service
+      charge statement, Expense report, Trade confirmation, Cost statement, Account statement,
+      Official notice.
     title_pattern: "{{ contact }} – Invoice{% if field.invoice_number %} {{ field.invoice_number }}{% endif %}"
     groups: [Finances]
     icon: receipt
