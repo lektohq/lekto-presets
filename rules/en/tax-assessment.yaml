@@ -12,7 +12,7 @@ rules:
           value: assessment
     actions:
       - type: set_document_type
-        document_type: Tax assessment
+        document_type: Official notice
       - type: add_tags
         tags: [Taxes]
       - type: set_resubmission
@@ -21,15 +21,13 @@ rules:
           shift: {count: 3, unit: weeks}
         note: Check the assessment; an objection is possible within a time limit only.
 document_types:
-  - name: Tax assessment
-    description: Assessments of the tax office on income tax, property tax and other taxes, also
-      on advance payments.
-    groups: [Finances]
-    icon: landmark
+  - name: Official notice
+    description: >-
+      Binding decision of an authority or a fund: tax assessment, vehicle tax assessment, notice on
+      parental allowance, child benefit or unemployment benefit, penalty notice. Not: Pension
+      statement.
+    icon: stamp
 tags:
-  - name: Finances
-    scope: document_type
-    icon: wallet
   - name: Taxes
     icon: landmark
     color: blue
