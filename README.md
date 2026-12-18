@@ -26,7 +26,10 @@ Each preset is a file `<kind>/<language>/<name>.yaml`:
   `open-invoices.yaml`).
 - A file is about the first thing of its folder's kind in it. It holds everything that thing
   names that a preset can hold: the type of a lens, the tags of a rule. Two presets may both hold
-  a thing; an import takes it once.
+  a thing; an import takes it once and joins its sets of names (the types, required types and
+  choices of a field, the groups of a type, the headers of a webhook). Hold it the same otherwise:
+  where two differ in another setting, the first is taken. A field that several types bring along
+  lists only its own type in each file.
 
 ## Format
 
